@@ -1,5 +1,7 @@
 # Global-Covid-19-Impact-Visualizer
 
+![COVID-19: the Power BI dashboard with a world map of confirmed cases](images/banner.png)
+
 *First Page*
 ![image](https://github.com/yashspatel/Global-Covid-19-Impact-Visualizer/assets/52578075/e70770bf-95d7-4933-add4-08c9da61e41a)
 
